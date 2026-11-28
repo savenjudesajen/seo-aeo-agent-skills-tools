@@ -1,11 +1,11 @@
 ---
 name: competitor-comparison-page-template
-description: Recommends the structure for "Brand vs Rival" comparison pages as a short two-section Word doc. Section 1 is a page-order table with a status per row (Keep, Rework, Add, Remove) and one short action. Section 2 shows the same order in screenshots that mix the company's existing sections with competitor and best-in-class patterns, one short caption under each image. Patterns come from a benchmark library of 12 published comparison pages (SaaS leaders plus vendors in ecommerce and SEO software) coded against 50 section types and packed into 26 blocks. A long build (wireframes, CMS model, build checks) is made only when asked. Use when asked for "Brand vs Rival" pages, vs pages, head-to-head pages, competitor comparison pages, alternative-to pages for one rival, or a recommended structure for comparison pages.
+description: Recommends the structure for "Brand vs Rival" comparison pages as a short two-section Word doc. Section 1 is a page-order table with a status per row (Keep, Rework, Add, Remove) and one short action. Section 2 shows the same order in screenshots that mix the company's existing sections with patterns from competitors and the strongest benchmark pages, one short caption under each image. Patterns come from a benchmark library of 12 published comparison pages (SaaS leaders plus vendors in ecommerce and SEO software) coded against 50 section types and packed into 26 blocks. A long build (wireframes, CMS model, build checks) is made only when asked. Use when asked for "Brand vs Rival" pages, vs pages, head-to-head pages, competitor comparison pages, alternative-to pages for one rival, or a recommended structure for comparison pages.
 license: Apache-2.0
 metadata:
   title: "Competitor Comparison Page Template"
   author: Saven Jude Sajen
-  version: "1.0.0"
+  version: "1.0.1"
   revisions: "44"
   repository: https://github.com/savenjudesajen/seo-aeo-agent-skills-tools
   homepage: https://unilytics.ai/skills/competitor-comparison-page-template/

@@ -1,11 +1,11 @@
 ---
 name: doc-template-design
-description: Builds polished client-facing Word documents (.docx) from scratch in a neutral, documented layout (title, meta line, lead, numbered sections, fact tables, header-row tables, status chips, figures, running header and footer), or in a client's brand with colours and fonts measured from their live website and confirmed on a preview, or in the client's own template file. Works out who the document is for and asks when that is unclear. Carries the generator, a browser brand probe and theme builder, a wireframe kit, an offline docx gate and a render audit. Use when asked for a doc, report, brief, recommendation, audit write-up, action request, how-to, checklist or proposal as a Word file, "on brand", "in the client's colours", "in their template", "like a real agency deliverable", or when a document "looks AI generated" and needs a consistent professional layout.
+description: Builds client-facing Word documents (.docx) from scratch in a neutral, documented layout (title, meta line, lead, numbered sections, fact tables, header-row tables, status chips, figures, running header and footer), or in a client's brand with colours and fonts measured from their live website and confirmed on a preview, or in the client's own template file. Works out who the document is for and asks when that is unclear. Carries the generator, a browser brand probe and theme builder, a wireframe kit, an offline docx gate and a render audit. Use when asked for a doc, report, brief, recommendation, audit write-up, action request, how-to, checklist or proposal as a Word file, "on brand", "in the client's colours", "in their template", "like a real agency deliverable", or when a document "looks AI generated" and needs a consistent professional layout.
 license: Apache-2.0
 metadata:
   title: "Doc Template Design"
   author: Saven Jude Sajen
-  version: "1.0.0"
+  version: "1.0.1"
   revisions: "37"
   repository: https://github.com/savenjudesajen/seo-aeo-agent-skills-tools
   homepage: https://unilytics.ai/skills/doc-template-design/
