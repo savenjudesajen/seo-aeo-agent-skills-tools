@@ -229,7 +229,7 @@ data tools (vendor APIs or Unilytics credits).
 ## About the author
 
 I'm [Saven Jude Sajen](https://github.com/savenjudesajen), founder of UnivSense, a digital marketing agency working with partners across
-the US. I'm also an AI Engineer on the marketing team at AirOps.
+the US. I'm also an AI Engineer on an in-house marketing team.
 
 Before that I was an SEO Manager at Neil Patel Digital, running SEO for some of the biggest
 enterprises, then worked at Incubeta (acquired by Carlyle) and Wellington Management.
